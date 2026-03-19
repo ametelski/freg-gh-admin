@@ -1,0 +1,13 @@
+name: Add GitHub App to Repository
+description: Request installation of the GitHub App on a repository
+title: "[App Install] <owner>/<repo>"
+labels: ["github-app", "automation"]
+body:
+  - type: input
+    id: repo_url
+    attributes:
+      label: Repository URL
+      description: Full GitHub repository URL
+      placeholder: https://github.com/org-name/repo-name
+    validations:
+      required: true
